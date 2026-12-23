@@ -1,4 +1,4 @@
-# Quantum Image Edge Detection
+# Quantum Image Edge Detection. 
 
 An interactive image-processing application that explores classical and quantum-inspired edge detection techniques using Python, Qiskit, and Streamlit.
 
