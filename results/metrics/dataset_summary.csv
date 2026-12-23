@@ -1,0 +1,4 @@
+split,image_count,annotation_count,missing_annotations,missing_images
+train,200,200,0,0
+val,100,100,0,0
+test,200,200,0,0

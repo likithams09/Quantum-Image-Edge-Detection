@@ -1,0 +1,8 @@
+C:\Users\mshre\Downloads\Quantum_Image_Edge_Detection\src\classical\edge_detection.py : Line 206 : def calculate_edge_statistics(edge_image):
+C:\Users\mshre\Downloads\Quantum_Image_Edge_Detection\src\data\dataset_exploration.py : Line 48 : def explore_dataset():
+C:\Users\mshre\Downloads\Quantum_Image_Edge_Detection\src\data\dataset_exploration.py : Line 212 : def generate_visualisations(image_df, summary_df):
+C:\Users\mshre\Downloads\Quantum_Image_Edge_Detection\src\data\dataset_exploration.py : Line 295 : def inspect_annotations():
+C:\Users\mshre\Downloads\Quantum_Image_Edge_Detection\src\evaluation\quantum_evaluation.py : Line 85 : def evaluate_prediction(name, image_path):
+C:\Users\mshre\Downloads\Quantum_Image_Edge_Detection\src\preprocessing\image_preprocessing.py : Line 62 : def extract_consensus_boundary(mat_path):
+C:\Users\mshre\Downloads\Quantum_Image_Edge_Detection\src\preprocessing\image_preprocessing.py : Line 104 : def preprocess_image(image_path):
+C:\Users\mshre\Downloads\Quantum_Image_Edge_Detection\src\preprocessing\image_preprocessing.py : Line 134 : def process_dataset():

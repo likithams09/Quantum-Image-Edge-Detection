@@ -1,0 +1,4 @@
+Image,Method,Edge Pixels,Edge Percentage
+100075.png,Sobel,154178,99.8556
+100075.png,Canny,17386,11.2603
+100075.png,Laplacian,151566,98.1639
